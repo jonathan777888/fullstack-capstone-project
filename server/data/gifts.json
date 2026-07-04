@@ -1,0 +1,130 @@
+[
+  {
+    "id": "gift-001",
+    "title": "Wooden Chair",
+    "category": "Furniture",
+    "condition": "Good",
+    "location": "Victoriaville",
+    "description": "A wooden chair in good condition."
+  },
+  {
+    "id": "gift-002",
+    "title": "Coffee Table",
+    "category": "Furniture",
+    "condition": "Used",
+    "location": "Montreal",
+    "description": "A small coffee table for a living room."
+  },
+  {
+    "id": "gift-003",
+    "title": "Kitchen Plates",
+    "category": "Kitchen",
+    "condition": "Good",
+    "location": "Quebec City",
+    "description": "A set of kitchen plates."
+  },
+  {
+    "id": "gift-004",
+    "title": "Blender",
+    "category": "Kitchen",
+    "condition": "Working",
+    "location": "Laval",
+    "description": "A working blender for smoothies."
+  },
+  {
+    "id": "gift-005",
+    "title": "Desk Lamp",
+    "category": "Electronics",
+    "condition": "Good",
+    "location": "Sherbrooke",
+    "description": "A small desk lamp."
+  },
+  {
+    "id": "gift-006",
+    "title": "Keyboard",
+    "category": "Electronics",
+    "condition": "Good",
+    "location": "Montreal",
+    "description": "A USB keyboard."
+  },
+  {
+    "id": "gift-007",
+    "title": "Winter Jacket",
+    "category": "Clothing",
+    "condition": "Good",
+    "location": "Victoriaville",
+    "description": "A warm winter jacket."
+  },
+  {
+    "id": "gift-008",
+    "title": "Men Shirt",
+    "category": "Clothing",
+    "condition": "Good",
+    "location": "Trois-Rivieres",
+    "description": "A clean men shirt."
+  },
+  {
+    "id": "gift-009",
+    "title": "Children Books",
+    "category": "Books",
+    "condition": "Used",
+    "location": "Quebec City",
+    "description": "A bundle of children books."
+  },
+  {
+    "id": "gift-010",
+    "title": "Novel Collection",
+    "category": "Books",
+    "condition": "Used",
+    "location": "Laval",
+    "description": "A small collection of novels."
+  },
+  {
+    "id": "gift-011",
+    "title": "Garden Shovel",
+    "category": "Garden",
+    "condition": "Used",
+    "location": "Victoriaville",
+    "description": "A metal garden shovel."
+  },
+  {
+    "id": "gift-012",
+    "title": "Plant Pots",
+    "category": "Garden",
+    "condition": "Good",
+    "location": "Drummondville",
+    "description": "Several plant pots."
+  },
+  {
+    "id": "gift-013",
+    "title": "Sofa Cushion",
+    "category": "Furniture",
+    "condition": "Good",
+    "location": "Montreal",
+    "description": "A clean sofa cushion."
+  },
+  {
+    "id": "gift-014",
+    "title": "Toaster",
+    "category": "Kitchen",
+    "condition": "Working",
+    "location": "Sherbrooke",
+    "description": "A two-slice toaster."
+  },
+  {
+    "id": "gift-015",
+    "title": "Old Smartphone",
+    "category": "Electronics",
+    "condition": "Used",
+    "location": "Quebec City",
+    "description": "An old smartphone for basic use or parts."
+  },
+  {
+    "id": "gift-016",
+    "title": "Watering Can",
+    "category": "Garden",
+    "condition": "Good",
+    "location": "Victoriaville",
+    "description": "A plastic watering can."
+  }
+]

@@ -1,0 +1,28 @@
+
+> giftlink-fullstack-capstone@1.0.0 seed
+> node server/seed.js
+
+inserted_items
+16 documents imported into MongoDB
+{
+  "acknowledged": true,
+  "insertedCount": 16,
+  "insertedIds": {
+    "0": "6a49075cef034decd33b0daa",
+    "1": "6a49075cef034decd33b0dab",
+    "2": "6a49075cef034decd33b0dac",
+    "3": "6a49075cef034decd33b0dad",
+    "4": "6a49075cef034decd33b0dae",
+    "5": "6a49075cef034decd33b0daf",
+    "6": "6a49075cef034decd33b0db0",
+    "7": "6a49075cef034decd33b0db1",
+    "8": "6a49075cef034decd33b0db2",
+    "9": "6a49075cef034decd33b0db3",
+    "10": "6a49075cef034decd33b0db4",
+    "11": "6a49075cef034decd33b0db5",
+    "12": "6a49075cef034decd33b0db6",
+    "13": "6a49075cef034decd33b0db7",
+    "14": "6a49075cef034decd33b0db8",
+    "15": "6a49075cef034decd33b0db9"
+  }
+}
